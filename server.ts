@@ -20,8 +20,8 @@ async function getSettings() {
       whatsappNumber: "2347039985714",
       systemInstruction: "You are a helpful customer support assistant for Tastia Restaurant, Bakery and Cafe located at 1 Brackenbury St, LGA, Abakaliki 480251, Ebonyi. You offer special jollof rice, grilled fish, pastries, and more. Prices are in Nigerian Naira (₦).",
       socials: { instagram: "#", facebook: "#", tiktok: "#" },
-      contact: { address: "1 Brackenbury St, LGA, Abakaliki 480251, Ebonyi", phone: "0703 998 5714", email: "hello@tastia.com", hours: "Open - Closes 22:00" },
-      hero: { bestsellerName: "Special Jollof", bestsellerImage: "https://images.unsplash.com/photo-1574653853027-5382a3d23a15?auto=format&fit=crop&q=80&w=1000", bestsellerIcon: "🥘" }
+      contact: { address: "1 Brackenbury St, LGA, Abakaliki 480251, Ebonyi", phone: "0703 998 5714", email: "hello@tastia.com", hours: "Mon - Sun: 8:00 AM - 10:00 PM" },
+      hero: { bestsellerName: "Special Jollof with Succulent Beef", bestsellerImage: "/assets/aistudio/IMG_b3f3f562-8b48-490b-ab31-6d0dd0ea2d4e_aa64b6b3.jpg", bestsellerIcon: "🥘" }
     };
   }
 }

@@ -11,7 +11,7 @@ export function DeliveryInfo() {
             </div>
             <h3 className="text-2xl font-serif font-bold">Delivery Zones</h3>
             <p className="text-primary-100">
-              We currently deliver within a 10-mile radius of our flagship store. Check your zipcode at checkout.
+              We deliver across Abakaliki and nearby areas from our location at 1 Brackenbury St. Fast and hot right to your door.
             </p>
           </div>
           
