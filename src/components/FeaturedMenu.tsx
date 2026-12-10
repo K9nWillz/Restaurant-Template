@@ -52,6 +52,7 @@ export function FeaturedMenu() {
           <div className="relative w-full md:w-64">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-stone-400" size={18} />
             <input 
+              id="menu-search-input"
               type="text" 
               placeholder="Search menu..."
               value={searchQuery}
